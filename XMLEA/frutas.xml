@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MBGC-->
+<!-- EJERCICIO 1 -->
+ 
+<!-- LA RAIZ SERA LLAMADA FRUTAS, SE COLOOCARA LOS ATRIBUTOS-->
+<frutas>
+    <fruta>
+        <!-- FRUTA 1, IDENTIFICARLO SOLO CON NOMBRE-->
+        <nombre>cereza</nombre>
+    </fruta>
+    <fruta>
+        <!-- FRUTA 2, IDENTIFICARLO SOLO CON NOMBRE-->
+        <nombre>naranja</nombre>
+    </fruta>
+    <fruta>
+        <!-- FRUTA 3, IDENTIFICARLO SOLO CON NOMBRE-->
+        <nombre>manzana</nombre>
+    </fruta>
+    <fruta>
+        <!-- FRUTA 4, IDENTIFICARLO SOLO CON NOMBRE-->
+        <nombre>mango</nombre>
+    </fruta>
+    <fruta>
+        <!-- FRUTA 5, IDENTIFICARLO SOLO CON NOMBRE-->
+        <nombre>papaya</nombre>
+    </fruta>
+    <fruta>
+        <!-- FRUTA 6, IDENTIFICARLO SOLO CON NOMBRE-->
+        <nombre>duranzno</nombre>
+    </fruta>
+    <fruta>
+        <!-- FRUTA 7, IDENTIFICARLO SOLO CON NOMBRE-->
+        <nombre>melon</nombre>
+    </fruta>
+    <fruta>
+        <!-- FRUTA 8, IDENTIFICARLO SOLO CON NOMBRE-->
+        <nombre>sandia</nombre>
+    </fruta>
+    <fruta>
+        <!-- FRUTA 9, IDENTIFICARLO SOLO CON NOMBRE-->
+        <nombre>fresa</nombre>
+    </fruta>
+    <fruta>
+        <!-- FRUTA 10, IDENTIFICARLO SOLO CON NOMBRE-->
+        <nombre>kiwi</nombre>
+    </fruta>
+</frutas>

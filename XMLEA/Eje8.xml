@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MBGC -->
+<!-- EJERCICIO 8 -->
+
+<!-- Solicitud comercial de abastecimiento de ferretería -->
+<!-- Atributos principales: identificador único, fecha de emisión y nivel de prioridad -->
+<pedido numero="PED-2026-003" fecha="2026-03-12" prioridad="normal">
+  <!-- Datos de filiación del comprador -->
+  <cliente>
+    <nombre>José Antonio</nombre>
+    <apellidos>García Soto</apellidos>
+  </cliente>
+  <!-- Datos geográficos para el despacho físico del paquete -->
+  <direccionEnvio>
+    <calle>4a Calle</calle>
+    <numero>16-42</numero>
+    <zona>3</zona>
+    <ciudad>Escuintla</ciudad>
+    <codigoPostal>05001</codigoPostal>
+    <!-- Nombre consignado para la firma de entrega -->
+    <receptor>Mónica García</receptor>
+  </direccionEnvio>
+  <!-- Dirección fiscal para emisión de comprobante tributario -->
+  <direccionFacturacion>
+    <calle>4a Calle</calle>
+    <numero>16-42</numero>
+    <zona>3</zona>
+    <ciudad>Escuintla</ciudad>
+    <codigoPostal>05001</codigoPostal>
+  </direccionFacturacion>
+  <!-- Contenedor del inventario solicitado por el cliente -->
+  <productos>
+    <!-- Artículo 1: Cemento -->
+    <producto codigo="CEM-425" cantidad="5">
+      <nombre>Cemento</nombre>
+      <!-- Metadatos técnicos del material -->
+      <caracteristicas>
+        <peso unidad="kg">42.5</peso>
+      </caracteristicas>
+      <precio moneda="GTQ">82.50</precio>
+    </producto>
+    <!-- Artículo 2: Tubo PVC -->
+    <producto codigo="PVC-050" cantidad="10">
+      <nombre>Tubo PVC de media pulgada</nombre>
+      <!-- Metadatos técnicos del material -->
+      <caracteristicas>
+        <diametro unidad="pulgadas">0.5</diametro>
+      </caracteristicas>
+      <precio moneda="GTQ">18.90</precio>
+    </producto>
+    <!-- Artículo 3: Taladro eléctrico -->
+    <producto codigo="TAL-E500" cantidad="1">
+      <nombre>Taladro eléctrico</nombre>
+      <!-- Metadatos técnicos del material -->
+      <caracteristicas>
+        <potencia unidad="W">500</potencia>
+        <alimentacion>eléctrica</alimentacion>
+      </caracteristicas>
+      <precio moneda="GTQ">650.00</precio>
+    </producto>
+  </productos>
+  <!-- Notas adicionales y especificaciones de entrega planteadas por el usuario -->
+  <observaciones>Necesito el pedido para el próximo sábado.</observaciones>
+</pedido>

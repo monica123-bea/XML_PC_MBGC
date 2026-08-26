@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MBGC -->
+<!-- EJERCICIO 7 -->
+
+<!-- Solicitud comercial de abastecimiento de material educativo -->
+<!-- Atributos principales: identificador único, fecha de registro y nivel de servicio logístico -->
+<pedido numero="PED-2026-002" fecha="2026-08-26" prioridad="expres">
+  <!-- Datos de filiación del comprador -->
+  <cliente>
+    <nombre>Ana Lucía</nombre>
+    <apellidos>Pérez Ramírez</apellidos>
+  </cliente>
+  <!-- Datos geográficos para el despacho físico del paquete -->
+  <direccionEnvio>
+    <calle>6a Avenida</calle>
+    <numero>14-30</numero>
+    <zona>1</zona>
+    <ciudad>Quetzaltenango</ciudad>
+    <codigoPostal>09001</codigoPostal>
+    <!-- Nombre consignado para la firma de entrega -->
+    <receptor>Mónica García</receptor>
+  </direccionEnvio>
+  <!-- Dirección fiscal para emisión de comprobante tributario -->
+  <direccionFacturacion>
+    <calle>6a Avenida</calle>
+    <numero>14-30</numero>
+    <zona>1</zona>
+    <ciudad>Quetzaltenango</ciudad>
+    <codigoPostal>09001</codigoPostal>
+  </direccionFacturacion>
+  <!-- Contenedor del inventario solicitado por el cliente -->
+  <productos>
+    <!-- Artículo 1: SKU y unidades solicitadas mapeados como atributos -->
+    <producto codigo="LIB-MAT-101" cantidad="3">
+      <nombre>Matemática Primero Básico</nombre>
+      <!-- Metadatos de la casa editorial -->
+      <caracteristicas>
+        <editorial>Educación Moderna</editorial>
+      </caracteristicas>
+      <precio moneda="GTQ">125.00</precio>
+    </producto>
+    <!-- Artículo 2: SKU y unidades solicitadas mapeados como atributos -->
+    <producto codigo="DIC-ESP-02" cantidad="2">
+      <nombre>Diccionario de Español</nombre>
+      <!-- Metadatos de la casa editorial -->
+      <caracteristicas>
+        <editorial>Lengua Viva</editorial>
+      </caracteristicas>
+      <precio moneda="GTQ">85.75</precio>
+    </producto>
+  </productos>
+  <!-- Notas adicionales y especificaciones de entrega planteadas por el usuario -->
+  <observaciones>Necesita los libros antes del inicio de clases.</observaciones>
+</pedido>

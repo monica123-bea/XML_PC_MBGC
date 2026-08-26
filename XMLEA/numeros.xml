@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MBGC -->
+<!-- EJERCICIO 5 -->
+
+<!-- LA RAIZ SERA LLAMADA NUMEROS, SE COLOCARA LOS ATRIBUTOS-->
+<numeros>
+    <!-- TIENE QUE ESCRIBIR LOS NUMRO DEL 1 AL 10, 
+        LOS NUMEROS TIENEN QUE SER ESCRITOS (LETRA POR LETRA) Y EL NUMERO
+        EL CUARTO NUMERO SERA LA CLAVE-->
+    <numero letra="u" letra2="n" letra3="o">1</numero>
+    <numero letra="d" letras2="o" letra3="s">2</numero>
+    <numero letra="t" letras2="r" letra3="e" letra4="s">3</numero>
+    <numero letra="c" letras2="l" letra3="a" letra4="v" letra5="e">23</numero>
+    <numero letra="c" letras2="i" letra3="n" letra4="c" letra5="o">5</numero>
+    <numero letra="s" letras2="e" letra3="e" letra4="s">6</numero>
+    <numero letra="s" letras2="i" letra3="e" letra4="t" letra5="e">7</numero>
+    <numero letra="o" letras2="c" letra3="h" letra4="o">8</numero>
+    <numero letra="n" letras2="u" letra3="e" letra4="v" letra5="e">9</numero>
+    <numero letra="d" letras2="i" letra3="e" letra4="z">10</numero>
+</numeros>

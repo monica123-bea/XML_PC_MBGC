@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MBGC -->
+<!-- EJERCICIO 3 -->
+
+<!-- LA RAIZ SERA LLAMADA FIGURAS, SE COLOOCARA LOS ATRIBUTOS-->
+<figuras>
+    <figura_plana>
+        <!-- FIGURAS PLANAS, SE IDENTIFICARA CON NOMBRE Y LADOS-->
+        <nombre>cuadrado</nombre>
+        <lados>4</lados>
+    </figura_plana>
+    <figura_plana>
+        <!-- FIGURAS PLANAS, SE IDENTIFICARA CON NOMBRE Y LADOS-->
+        <nombre>triángulo</nombre>
+        <lados>3</lados>
+    </figura_plana>
+    <figura_plana>
+        <!-- FIGURAS PLANAS, SE IDENTIFICARA CON NOMBRE Y LADOS-->
+        <nombre>pentagono</nombre>
+        <lados>5</lados>
+    </figura_plana>
+    <figura_plana>
+        <!-- FIGURAS PLANAS, SE IDENTIFICARA CON NOMBRE Y LADOS-->
+        <nombre>hexagono</nombre>
+        <lados>6</lados>
+    </figura_plana>
+    <figura_plana>
+        <!-- FIGURAS PLANAS, SE IDENTIFICARA CON NOMBRE Y LADOS-->
+        <nombre>heptagono</nombre>
+        <lados>7</lados>
+    </figura_plana>
+    <figura_plana>
+        <!-- FIGURAS PLANAS, SE IDENTIFICARA CON NOMBRE Y LADOS-->
+        <nombre>octagono</nombre>
+        <lados>8</lados>
+    </figura_plana>
+    <figura_plana>
+        <!-- FIGURAS PLANAS, SE IDENTIFICARA CON NOMBRE Y LADOS-->
+        <nombre>enceagono</nombre>
+        <lados>9</lados>
+    </figura_plana>
+    <figura_plana>
+        <!-- FIGURAS PLANAS, SE IDENTIFICARA CON NOMBRE Y LADOS-->
+        <nombre>decagono</nombre>
+        <lados>10</lados>
+    </figura_plana>
+    <figura_plana>
+        <!-- FIGURAS PLANAS, SE IDENTIFICARA CON NOMBRE Y LADOS-->
+        <nombre>undecagono</nombre>
+        <lados>11</lados>
+    </figura_plana>
+    <figura_tridimensional>
+        <!-- FIGURAS TRIDIMENSIONALES, SE IDENTIFICARA CON NOMBRE, ARISTA Y CARAS-->
+        <nombre>cubo</nombre>
+        <arista>12</arista>
+        <caras>6</caras>
+    </figura_tridimensional>
+    <figuras_tridimensional>
+        <!-- FIGURAS TRIDIMENSIONALES, SE IDENTIFICARA CON NOMBRE, ARISTA Y CARAS-->
+        <nombre>prisma rectangular</nombre>
+        <arista>12</arista>
+        <caras>6</caras>
+    </figuras_tridimensional>
+    <figuras_tridimensional>
+        <!-- FIGURAS TRIDIMENSIONALES, SE IDENTIFICARA CON NOMBRE, ARISTA Y CARAS-->
+        <nombre>prisma triangular</nombre>
+        <arista>9</arista>
+        <caras>5</caras>
+    </figuras_tridimensional>
+    <figuras_tridimensional>
+        <!-- FIGURAS TRIDIMENSIONALES, SE IDENTIFICARA CON NOMBRE, ARISTA Y CARAS-->
+        <nombre>arista cuadrangular</nombre>
+        <arista>8</arista>
+        <caras>5</caras>
+    </figuras_tridimensional>
+    <figuras_tridimensional>
+        <!-- FIGURAS TRIDIMENSIONALES, SE IDENTIFICARA CON NOMBRE, ARISTA Y CARAS-->
+        <nombre>tetraedro</nombre>
+        <arista>6</arista>
+        <caras>4</caras>
+    </figuras_tridimensional>
+    <figuras_tridimensional>
+        <!-- FIGURAS TRIDIMENSIONALES, SE IDENTIFICARA CON NOMBRE, ARISTA Y CARAS-->
+        <nombre>octaedro</nombre>
+        <arista>12</arista>
+        <caras>4</caras>
+    </figuras_tridimensional>
+    <figuras_tridimensional>
+        <!-- FIGURAS TRIDIMENSIONALES, SE IDENTIFICARA CON NOMBRE, ARISTA Y CARAS-->
+        <nombre>prisma pentagonal</nombre>
+        <arista>15</arista>
+        <caras>7</caras>
+    </figuras_tridimensional>
+    <figuras_tridimensional>
+        <!-- FIGURAS TRIDIMENSIONALES, SE IDENTIFICARA CON NOMBRE, ARISTA Y CARAS-->
+        <nombre>prisma hexagonal</nombre>
+        <arista>18</arista>
+        <caras>8</caras>
+    </figuras_tridimensional>
+   
+</figuras>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MBGC -->
+<!-- EJERCICIO 2 -->
+
+<!-- LA RAIZ SERA LLAMADA VEHICULOS, SE COLOOCARA LOS ATRIBUTOS-->
+<vehiculos>
+    <terrestre>
+    <!-- SE ESCRIBIERON 7 VEHICULOS TERRESTRES, SE PONDRA SOLO SU NOMBRE-->
+    <vehiculo>bicicleta</vehiculo>
+    <vehiculo>coche</vehiculo>
+    <vehiculo>tractor</vehiculo>
+    <vehiculo>camioneta</vehiculo>
+    <vehiculo>tren</vehiculo>
+    <vehiculo>autobus</vehiculo>
+    <vehiculo>trailer</vehiculo>
+    </terrestre>
+    <acuaticos>
+        <!-- SE ESCRIBIERON 7 VEHICULOS ACUATICOS, SE PONDRA SOLO SU NOMBRE-->
+        <vehiculo>canoa</vehiculo>
+        <vehiculo>crucero</vehiculo>
+        <vehiculo>submarino</vehiculo>
+        <vehiculo>lancha</vehiculo>
+        <vehiculo>velero</vehiculo>
+    </acuaticos>
+    <aereos>
+        <!-- SE ESCRIBIERON 7 VEHICULOS AEREOS, SE PONDRA SOLO SU NOMBRE-->
+        <vehiculo>avioneta</vehiculo>
+        <vehiculo>helicópter</vehiculo>
+        <vehiculo>dron</vehiculo>
+        <vehiculo>planeador</vehiculo>
+        <vehiculo>globo aerostatico</vehiculo>
+        <vehiculo>dirigible</vehiculo>
+    </aereos>
+</vehiculos>

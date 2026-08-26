@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MBGC -->
+<!-- EJERCICIO 4 -->
+
+<!-- LA RAIZ SERA LLAMADA TRIANGULO, SE COLOOCARA LOS ATRIBUTOS-->
+<triangulo>
+    <!-- TRIANGULOS, ESTE DARON LOS ATRIBUTOS, LA BASE Y LA ALTURA
+        DE 10 TRIANGULOS EL NUMERO QUE DESEEN -->
+    <triangulo base="7" altura="5"></triangulo>
+    <triangulo base="2" altura="6"></triangulo>
+    <triangulo base="3" altura="3"></triangulo>
+    <triangulo base="5" altura="9"></triangulo>
+    <triangulo base="6" altura="4"></triangulo>
+    <triangulo base="8" altura="2"></triangulo>
+    <triangulo base="4" altura="8"></triangulo>
+    <triangulo base="9" altura="7"></triangulo>
+    <triangulo base="10" altura="6"></triangulo>
+    <triangulo base="8" altura="10"></triangulo>
+</triangulo>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MBGC -->
+<!-- EJERCICIO 9 -->
+
+<!-- Solicitud comercial de abastecimiento de muebles -->
+<!-- Atributos principales: identificador único, fecha de emisión y nivel de prioridad -->
+<pedido numero="PED-2026-004" fecha="2026-06-02" prioridad="normal">
+  <!-- Datos de filiación del comprador -->
+  <cliente>
+    <nombre>María Fernanda</nombre>
+    <apellidos>López Castillo</apellidos>
+  </cliente>
+  <!-- Datos geográficos para el despacho físico del paquete -->
+  <direccionEnvio>
+    <calle>20 Calle</calle>
+    <numero>5-60</numero>
+    <zona>10</zona>
+    <ciudad>Guatemala</ciudad>
+    <codigoPostal>01010</codigoPostal>
+    <!-- Nombre consignado para la firma de entrega -->
+    <receptor>Mónica García</receptor>
+  </direccionEnvio>
+  <!-- Dirección fiscal para emisión de comprobante tributario -->
+  <direccionFacturacion>
+    <calle>Avenida Petapa</calle>
+    <numero>35-10</numero>
+    <zona>12</zona>
+    <ciudad>Guatemala</ciudad>
+    <codigoPostal>01012</codigoPostal>
+  </direccionFacturacion>
+  <!-- Contenedor del inventario solicitado por el cliente -->
+  <productos>
+    <!-- Artículo 1: Escritorio -->
+    <producto codigo="ESC-440" cantidad="1">
+      <nombre>Escritorio para computadora</nombre>
+      <!-- Metadatos técnicos del material -->
+      <caracteristicas>
+        <material>madera</material>
+        <color>café</color>
+      </caracteristicas>
+      <precio moneda="GTQ">1250.00</precio>
+    </producto>
+    <!-- Artículo 2: Silla -->
+    <producto codigo="SIL-220" cantidad="4">
+      <nombre>Silla</nombre>
+      <!-- Metadatos técnicos del material -->
+      <caracteristicas>
+        <material>metal y tela</material>
+        <color>negro</color>
+      </caracteristicas>
+      <precio moneda="GTQ">375.00</precio>
+    </producto>
+  </productos>
+  <!-- Notas adicionales y especificaciones de entrega planteadas por el usuario -->
+  <observaciones>Por favor verificar que los muebles no tengan daños antes de enviarlos.</observaciones>
+</pedido>

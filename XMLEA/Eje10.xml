@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MBGC -->
+<!-- EJERCICIO 10 -->
+
+<!-- Solicitud comercial de abastecimiento de electrodomésticos -->
+<!-- Atributos principales: identificador único, fecha de emisión y nivel de prioridad -->
+<pedido numero="PED-2026-005" fecha="2026-07-18" prioridad="normal">
+  <!-- Datos de filiación del comprador -->
+  <cliente>
+    <nombre>Ricardo</nombre>
+    <apellidos>Morales Díaz</apellidos>
+  </cliente>
+  <!-- Datos geográficos para el despacho físico del paquete -->
+  <direccionEnvio>
+    <calle>3a Avenida</calle>
+    <numero>7-55</numero>
+    <zona>2</zona>
+    <ciudad>Mixco</ciudad>
+    <codigoPostal>01057</codigoPostal>
+    <!-- Nombre consignado para la firma de entrega -->
+    <receptor>Mónica García</receptor>
+  </direccionEnvio>
+  <!-- Dirección fiscal para emisión de comprobante tributario -->
+  <direccionFacturacion>
+    <calle>8a Calle</calle>
+    <numero>10-22</numero>
+    <zona>1</zona>
+    <ciudad>Mixco</ciudad>
+    <codigoPostal>01057</codigoPostal>
+  </direccionFacturacion>
+  <!-- Contenedor del inventario solicitado por el cliente -->
+  <productos>
+    <!-- Artículo 1: Refrigeradora -->
+    <producto codigo="REF-140G" cantidad="1">
+      <nombre>Refrigeradora</nombre>
+      <!-- Metadatos técnicos del aparato -->
+      <caracteristicas>
+        <capacidad unidad="pies3">14</capacidad>
+        <color>gris</color>
+      </caracteristicas>
+      <precio moneda="GTQ">4850.00</precio>
+    </producto>
+    <!-- Artículo 2: Microondas -->
+    <producto codigo="MIC-1000" cantidad="1">
+      <nombre>Horno microondas</nombre>
+      <!-- Metadatos técnicos del aparato -->
+      <caracteristicas>
+        <potencia unidad="W">1000</potencia>
+        <color>negro</color>
+      </caracteristicas>
+      <precio moneda="GTQ">950.00</precio>
+    </producto>
+  </productos>
+  <!-- Notas adicionales y especificaciones de entrega planteadas por el usuario -->
+  <observaciones>Necesito que la entrega sea durante la mañana.</observaciones>
+</pedido>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MBGC -->
+<!-- EJERCICIO 11 -->
+
+<!-- Solicitud comercial de abastecimiento de herramientas de jardinería -->
+<!-- Atributos principales: identificador único, fecha de emisión y nivel de prioridad -->
+<pedido numero="PED-2011-001" fecha="2011-09-15" prioridad="urgente">
+  <!-- Datos de filiación del comprador -->
+  <cliente>
+    <nombre>Roberto</nombre>
+    <apellidos>Movilla</apellidos>
+  </cliente>
+  <!-- Datos geográficos para el despacho físico del paquete -->
+  <direccionEnvio>
+    <calle>Plaza de la Duquesa</calle>
+    <numero>12</numero>
+    <ciudad>Albacete</ciudad>
+    <codigoPostal>05020</codigoPostal>
+    <!-- Nombre consignado para la firma de entrega -->
+    <receptor>Mónica García</receptor>
+  </direccionEnvio>
+  <!-- Dirección fiscal para emisión de comprobante tributario -->
+  <direccionFacturacion>
+    <calle>General Ricardos</calle>
+    <numero>56</numero>
+    <ciudad>Madrid</ciudad>
+    <codigoPostal>28055</codigoPostal>
+  </direccionFacturacion>
+  <!-- Contenedor del inventario solicitado por el cliente -->
+  <productos>
+    <!-- Artículo 1: Cortadora de césped -->
+    <producto codigo="872-AA" cantidad="1">
+      <nombre>Cortadora de césped</nombre>
+      <!-- Metadatos técnicos del material -->
+      <caracteristicas>
+        <alimentacion>eléctrica</alimentacion>
+      </caracteristicas>
+      <precio moneda="EUR">148.95</precio>
+    </producto>
+    <!-- Artículo 2: Podadora para setos -->
+    <producto codigo="926-FH" cantidad="3">
+      <nombre>Podadora para setos</nombre>
+      <precio moneda="EUR">7.98</precio>
+    </producto>
+  </productos>
+  <!-- Notas adicionales y especificaciones de entrega planteadas por el usuario -->
+  <observaciones>Es urgente, por favor, el césped está muy alto.</observaciones>
+</pedido>
